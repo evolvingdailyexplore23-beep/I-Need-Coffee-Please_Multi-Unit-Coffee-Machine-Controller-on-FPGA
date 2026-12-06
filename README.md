@@ -3,7 +3,7 @@
 A Verilog controller for **three independent coffee machines that share one ice dispenser**, implemented on an FPGA board.
 Each machine runs its own 5-state FSM and ingredient stock, while a central arbiter queues ice requests and serves the **closest machine first**, locking the dispenser until that drink is finished.
 
-Course project for *EE3044 Digital System Design and Implementation*, National Central University.
+
 
 <!-- Add a short demo GIF or photo of the board here, e.g. ![demo](docs/demo.gif) -->
 
